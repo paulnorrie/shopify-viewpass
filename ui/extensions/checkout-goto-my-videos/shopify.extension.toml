@@ -6,7 +6,7 @@
 api_version = "2026-10"
 
 [[extensions]]
-name = "checkout-goto-my-videos"
+name = "Thank You Page: Goto My Videos"
 handle = "checkout-goto-my-videos"
 type = "ui_extension"
 uid = "e490d958-ebf1-4c3d-2e07-8727d12baff01b573ba9"
